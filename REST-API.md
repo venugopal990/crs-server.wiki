@@ -56,3 +56,42 @@ Method: `POST`
   "profileImage": "https://xx.xxx.xxx/image.png"
 }
 </pre>
+
+# List New Jobs
+Url: `/jobs`
+
+Method: `GET`
+
+**Request:**
+<pre>
+{
+}
+</pre>
+
+**Response:**
+<pre>
+{
+  "jobs": [
+    {
+      "id": 100,
+      "role": "Android Developer",
+      "skills": "Java, Android, JSON, SQLite",
+      "company": {
+        "id": "200",
+        "name": "Wipro",
+        "location": "Hydeabad"
+      }
+    },
+    {
+      "id": 102,
+      "role": "Java Developer",
+      "skills": "Java, Spring, J2EE",
+      "company": {
+        "id": "40",
+        "name": "Dell",
+        "location": "Mumbai"
+      }
+    }
+  ]
+}
+</pre>

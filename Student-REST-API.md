@@ -18,7 +18,6 @@ Method: `POST`
 {
   "name": "Venu Gopal",
   "email": "venu@gmail.com",
-  "password": "xxxxxxx",
   "rollNumber": "XXXXXX",
   "apiKey": "XXXXXXXXXXXXX",
   "numberOfJobs": 2,
